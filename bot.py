@@ -99,7 +99,7 @@ SUPER_ADMIN_NAME = "@afkchatgpt998"
 SUPER_ADMIN_LINK = "https://t.me/firbaselogs"
 SUPER_ADMINS = [8710308658]
 
-BOT_TOKEN = "your_bot_token"
+BOT_TOKEN = "8620872560:AAENbBgOXYLlBs7O1cUb8sq7ZXeZOE6QNhU"
 LOG_CHANNEL_ID = -1005833801926
 
 _DATA_FILE = "blast_data.json"
