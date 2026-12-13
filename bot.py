@@ -94,13 +94,13 @@ def default_reply_keyboard() -> ReplyKeyboardMarkup:
         resize_keyboard=True
     )
 
-MAIN_OWNER = 8710308658
-SUPER_ADMIN_NAME = "@YOURSOLUTIONs_BOT"
-SUPER_ADMIN_LINK = "https://t.me/YOURSOLUTIONs_BOT"
+MAIN_OWNER = 8431995898
+SUPER_ADMIN_NAME = "@afkchatgpt998"
+SUPER_ADMIN_LINK = "https://t.me/firbaselogs"
 SUPER_ADMINS = [8710308658]
 
-BOT_TOKEN = "8446736192:AAFueI7FEBdz47TRyEoOc8r2akxZfT3eBkg"
-LOG_CHANNEL_ID = -1004331432654
+BOT_TOKEN = "your_bot_token"
+LOG_CHANNEL_ID = -1005833801926
 
 _DATA_FILE = "blast_data.json"
 _VERSION = "v3.5-MULTILINE"
